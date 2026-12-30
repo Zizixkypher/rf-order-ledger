@@ -1,7 +1,7 @@
 {
   "name": "Renegade Forge Custom Order Ledger",
   "short_name": "Renegade Forge",
-  "start_url": "./renegade_forge_tracker.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#EFE4CE",
